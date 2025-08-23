@@ -59,50 +59,6 @@ signetflow-frontend/
         └── api.js
 
 
-
-
-Install dependencies
-
-npm install
-
-
-Set up environment variables
-
-Create a .env file in the root directory.
-
-Add VITE_API_URL with your backend API URL. and pass it to utils > api.js
-
-
-✅ For production:
-
-VITE_API_URL=https://signetflow-backend.onrender.com/api
-
-Add VITE_API_URL in utils > api.js
-
-
-🏃‍♂️ Running Locally
-
-npm run dev
-
-http://localhost:5173
-
-
-🔗 Example API Connections
-
-Login/Register: /auth/login
-
-Upload document: /docs/upload
-
-Fetch docs: /docs
-
-Place signature: /signature/place
-
-Finalize signed PDF: /signature/finalize
-
-Send Email: /share/send
-
-
-
 🌟 Pages & Routes
 
 ✅ /register – User signup
