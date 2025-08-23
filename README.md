@@ -59,21 +59,14 @@ signetflow-frontend/
         └── api.js
 
 
-⚙️ Installation
-
-1️⃣ Clone the repo
-
-git clone https://github.com/JayThakor15/Signetflow-Frontend.git
-
-cd signetflow-frontend
 
 
-2️⃣ Install dependencies
+Install dependencies
 
 npm install
 
 
-3️⃣ Set up environment variables
+Set up environment variables
 
 Create a .env file in the root directory.
 
